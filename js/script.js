@@ -1,7 +1,7 @@
 // Original taskbar functionality
 let taskbar = document.getElementsByClassName("taskbar")[0];
 let startmenu = document.getElementsByClassName("startmenu")[0];
-const GLOBAL_PHONE_NUMBER = "+39-068-394-6077";
+const GLOBAL_PHONE_NUMBER = "0431-3630-1936";
 taskbar.addEventListener("click", () => {
   console.log("clicked");
   if (startmenu.style.bottom == "50px") {
